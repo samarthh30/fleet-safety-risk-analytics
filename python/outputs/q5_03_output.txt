@@ -1,0 +1,25 @@
+Silhouette by k:
+  k=2: 0.347
+  k=3: 0.230
+  k=4: 0.279
+  k=5: 0.261
+  k=6: 0.298
+
+Cluster profiles (means):
+profile                          Aggressive  Moderate   Safe
+lane_departure_per_M                   1.10      1.15   0.31
+overspeed_per_M                        4.48      0.91   1.08
+unsafe_following_distance_per_M        5.95      0.69   0.61
+unsafe_tail_distance_per_M             8.55      0.92   1.23
+mean_velocity                         33.82     31.91  33.80
+pct_over_60                            8.88      6.41   8.39
+idle_share                             0.02      0.02   0.01
+events                                10.80      2.00   1.75
+riskfactor                            20.08      3.68   3.24
+
+Drivers per profile:
+  Safe (12): A04, A07, A11, A15, A19, A24, A28, A31, A40, A62, A71, A77
+  Moderate (8): A20, A35, A44, A48, A51, A54, A58, A66
+  Aggressive (5): A39, A50, A73, A88, A97
+
+Saved q5_driver_clusters.png and q5_driver_clusters.csv
